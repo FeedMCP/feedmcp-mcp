@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.feedmcp/mcp",
   "title": "FeedMCP — Social Media Data MCP",
-  "description": "Social media, creator marketing, ad library & e-commerce data MCP across 21 global and Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
+  "description": "Social media data MCP across 21 global & Chinese platforms (193 endpoints). Pay per call.",
   "version": "0.1.1",
   "websiteUrl": "https://feedmcp.com/mcp/?utm_source=mcp_registry",
   "icons": [
