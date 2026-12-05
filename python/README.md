@@ -23,3 +23,5 @@ Python stdio-to-Streamable-HTTP MCP bridge for **FeedMCP** (`https://api.feedmcp
 - `find` and `describe` work without `FEEDMCP_API_KEY` and are always free.
 - `call` is pay-per-call from `$0.0003`; failed calls are free.
 - Node.js alternative: `npx -y @feedmcp/mcp`.
+
+mcp-name: com.feedmcp/mcp

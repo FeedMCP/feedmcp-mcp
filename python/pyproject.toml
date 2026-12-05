@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "feedmcp-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf, and uvx — public social media, creator marketing, ad library, and search trend data across 21 global and Chinese platforms (193 endpoints)."
 readme = "README.md"
 license = "MIT"
