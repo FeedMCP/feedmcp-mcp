@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        description: "Your FeedMCP API key (fmk_live_...). Optional for free find/describe; $0.10 free trial (no card): https://feedmcp.com/console/keys/?utm_source=smithery"
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@feedmcp/mcp'],
+      env: config.apiKey ? { FEEDMCP_API_KEY: config.apiKey } : {}
+    })

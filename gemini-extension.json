@@ -1,0 +1,11 @@
+{
+  "name": "feedmcp",
+  "version": "0.1.0",
+  "description": "Public social media, creator marketing, ad library and trend data across 21 global and Chinese platforms (193 endpoints): Xiaohongshu, Douyin, WeChat, Weibo, Bilibili, Zhihu, Kuaishou, TikTok, YouTube, X, Instagram, Reddit and more. Pay per call from $0.0003; failed calls are free.",
+  "mcpServers": {
+    "feedmcp": {
+      "command": "npx",
+      "args": ["-y", "@feedmcp/mcp"]
+    }
+  }
+}

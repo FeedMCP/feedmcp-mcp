@@ -1,0 +1,57 @@
+{
+  "name": "@feedmcp/mcp",
+  "version": "0.1.0",
+  "description": "FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf and Gemini CLI — public social media, creator marketing, ad library and e-commerce data across 21 global and Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
+  "type": "module",
+  "bin": {
+    "feedmcp-mcp": "./src/bin.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "com.feedmcp/mcp",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "feedmcp",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "wechat",
+    "weixin",
+    "wechat-official-account",
+    "wechat-channels",
+    "weibo",
+    "bilibili",
+    "zhihu",
+    "kuaishou",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "twitter",
+    "reddit",
+    "linkedin",
+    "social-media-api",
+    "ai-agents"
+  ],
+  "author": "FeedMCP",
+  "license": "MIT",
+  "homepage": "https://feedmcp.com/mcp/?utm_source=mcp_stdio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FeedMCP/feedmcp-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FeedMCP/feedmcp-mcp/issues"
+  }
+}
