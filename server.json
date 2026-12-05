@@ -3,7 +3,7 @@
   "name": "com.feedmcp/mcp",
   "title": "FeedMCP — Social Media Data MCP",
   "description": "Social media, creator marketing, ad library & e-commerce data MCP across 21 global and Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://feedmcp.com/mcp/?utm_source=mcp_registry",
   "icons": [
     {
@@ -20,6 +20,22 @@
     {
       "registryType": "npm",
       "identifier": "@feedmcp/mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FEEDMCP_API_KEY",
+          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "registryType": "pypi",
+      "identifier": "feedmcp-mcp",
       "version": "0.1.0",
       "transport": {
         "type": "stdio"

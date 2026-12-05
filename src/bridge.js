@@ -41,6 +41,7 @@ export function createBridge({
   let sessionId = null;
 
   function writeLine(str) {
+    if (output.destroyed || output.writableEnded) return;
     output.write(`${str}\n`);
   }
 

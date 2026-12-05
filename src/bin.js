@@ -4,6 +4,13 @@ import { helpText, parseConfig, VERSION } from "./config.js";
 
 const cfg = parseConfig();
 
+process.stdout.on("error", (err) => {
+  if (err && err.code === "EPIPE") {
+    process.exit(0);
+  }
+  throw err;
+});
+
 if (cfg.help) {
   process.stdout.write(`${helpText()}\n`);
   process.exit(0);

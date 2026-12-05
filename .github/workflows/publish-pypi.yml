@@ -1,0 +1,28 @@
+name: Publish Python feedmcp-mcp to PyPI
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Run Python bridge tests
+        working-directory: python
+        run: uv run --with "httpx>=0.27,<1.0" python -m unittest discover -s tests -v
+      - name: Build wheel and sdist
+        working-directory: python
+        run: uv build
+      - name: Publish to PyPI via Trusted Publishing
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: python/dist/

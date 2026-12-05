@@ -19,7 +19,7 @@
 
 ### Claude Desktop / Cursor / Cherry Studio / Cline / Windsurf
 
-在客户端的 MCP 配置文件中加入：
+**方式 A：Node.js (`npx`)**
 
 ```json
 {
@@ -27,6 +27,22 @@
     "feedmcp": {
       "command": "npx",
       "args": ["-y", "@feedmcp/mcp"],
+      "env": {
+        "FEEDMCP_API_KEY": "fmk_live_your_api_key"
+      }
+    }
+  }
+}
+```
+
+**方式 B：Python (`uvx`)**
+
+```json
+{
+  "mcpServers": {
+    "feedmcp": {
+      "command": "uvx",
+      "args": ["feedmcp-mcp"],
       "env": {
         "FEEDMCP_API_KEY": "fmk_live_your_api_key"
       }

@@ -1,6 +1,6 @@
 {
   "name": "@feedmcp/mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf and Gemini CLI — public social media, creator marketing, ad library and e-commerce data across 21 global and Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
   "type": "module",
   "bin": {

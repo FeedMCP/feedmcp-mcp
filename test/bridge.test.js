@@ -172,3 +172,17 @@ test("live end-to-end stdio bridge against https://api.feedmcp.com/mcp (free fin
   const txt = byId[3]?.result?.content?.[0]?.text || "";
   assert.match(txt, /xiaohongshu/);
 });
+
+test("exits cleanly on stdout EPIPE without unhandled error stack trace", async () => {
+  const child = spawn(process.execPath, [BIN, "--help"], {
+    stdio: ["ignore", "pipe", "pipe"],
+  });
+  let stderr = "";
+  child.stderr.on("data", (d) => {
+    stderr += d.toString("utf8");
+  });
+  child.stdout.destroy();
+  const code = await new Promise((r) => child.on("close", r));
+  assert.equal(code, 0, stderr);
+  assert.equal(stderr, "");
+});
