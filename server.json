@@ -27,7 +27,7 @@
       "environmentVariables": [
         {
           "name": "FEEDMCP_API_KEY",
-          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/",
+          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/?utm_source=mcp_registry&utm_medium=mcp_registry",
           "isRequired": false,
           "isSecret": true
         }
@@ -43,7 +43,7 @@
       "environmentVariables": [
         {
           "name": "FEEDMCP_API_KEY",
-          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/",
+          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/?utm_source=mcp_registry&utm_medium=mcp_registry",
           "isRequired": false,
           "isSecret": true
         }
