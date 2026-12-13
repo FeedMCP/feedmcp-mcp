@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.feedmcp/mcp",
-  "title": "FeedMCP — Social Media Data MCP",
-  "description": "Social media data MCP across 21 global & Chinese platforms (193 endpoints). Pay per call.",
-  "version": "0.1.1",
+  "title": "FeedMCP — Social & Ad MCP (YouTube, X, IG, TikTok, LinkedIn, Reddit, RedNote, Douyin, WeChat)",
+  "description": "4-tool OAuth MCP for YouTube, X, IG, TikTok, LinkedIn, Reddit, Xiaohongshu, Douyin & Ad Libraries.",
+  "version": "0.1.2",
   "websiteUrl": "https://feedmcp.com/mcp/?utm_source=mcp_registry",
   "icons": [
     {
@@ -20,7 +20,7 @@
     {
       "registryType": "npm",
       "identifier": "@feedmcp/mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
@@ -36,7 +36,7 @@
     {
       "registryType": "pypi",
       "identifier": "feedmcp-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },

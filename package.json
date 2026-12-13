@@ -1,7 +1,7 @@
 {
   "name": "@feedmcp/mcp",
-  "version": "0.1.1",
-  "description": "FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf and Gemini CLI — public social media, creator marketing, ad library and e-commerce data across 21 global and Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
+  "version": "0.1.2",
+  "description": "FeedMCP 4-tool OAuth 2.1 & stdio MCP bridge for Claude, Cursor, Windsurf & Gemini CLI — live public social & ad library data across 21 global & Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
   "type": "module",
   "bin": {
     "feedmcp-mcp": "src/bin.js"
@@ -41,6 +41,12 @@
     "twitter",
     "reddit",
     "linkedin",
+    "ad-library",
+    "meta-ad-library",
+    "oauth",
+    "claude",
+    "cursor",
+    "chatgpt",
     "social-media-api",
     "ai-agents"
   ],

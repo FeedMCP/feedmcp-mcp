@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "feedmcp-mcp"
-version = "0.1.1"
-description = "FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf, and uvx — public social media, creator marketing, ad library, and search trend data across 21 global and Chinese platforms (193 endpoints)."
+version = "0.1.2"
+description = "FeedMCP 4-tool OAuth 2.1 & stdio MCP bridge for Claude, Cursor, Windsurf, Cline, Cherry Studio, and uvx — live public social media & ad library data across 21 global and Chinese platforms (193 endpoints)."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10,<4.0"
@@ -25,6 +25,16 @@ keywords = [
   "tiktok",
   "youtube",
   "twitter",
+  "instagram",
+  "reddit",
+  "linkedin",
+  "ad-library",
+  "meta-ad-library",
+  "oauth",
+  "claude",
+  "cursor",
+  "chatgpt",
+  "ai-agents",
   "social-media-api",
 ]
 classifiers = [
@@ -43,6 +53,7 @@ feedmcp-mcp = "feedmcp_mcp.__main__:main"
 [project.urls]
 Homepage = "https://feedmcp.com/mcp/?utm_source=mcp_stdio_pypi"
 Documentation = "https://feedmcp.com/docs/?utm_source=mcp_stdio_pypi"
+"中文文档 (ZH)" = "https://feedmcp.com/zh/mcp/?utm_source=mcp_stdio_pypi"
 Repository = "https://github.com/FeedMCP/feedmcp-mcp"
 Issues = "https://github.com/FeedMCP/feedmcp-mcp/issues"
 
