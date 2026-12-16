@@ -1,7 +1,7 @@
 {
   "name": "@feedmcp/mcp",
-  "version": "0.1.2",
-  "description": "FeedMCP 4-tool OAuth 2.1 & stdio MCP bridge for Claude, Cursor, Windsurf & Gemini CLI — live public social & ad library data across 21 global & Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
+  "version": "0.1.3",
+  "description": "FeedMCP 4-tool OAuth & stdio MCP bridge for Claude, Cursor & Windsurf — live social & ad library data across 21 platforms (193 endpoints).",
   "type": "module",
   "bin": {
     "feedmcp-mcp": "src/bin.js"

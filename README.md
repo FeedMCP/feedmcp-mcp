@@ -2,7 +2,7 @@
 
 **把小红书、抖音、微信公众号/视频号、微博、B站、知乎、快手以及 TikTok、YouTube、X、Instagram、Reddit 等 21 个平台 193 个公开数据接口，通过标准 stdio MCP 接入 Claude Desktop、Cursor、Cherry Studio、Cline、Windsurf、Gemini CLI 等任意客户端。**
 
-> [English README](./README.en.md) · [官网与中文文档](https://feedmcp.com/zh/?utm_source=mcp_stdio) · [获取 API Key（送 $0.10 试用额度）](https://feedmcp.com/console/keys/?utm_source=mcp_stdio) · [全部 193 个接口与价格表](https://feedmcp.com/zh/pricing/?utm_source=mcp_stdio)
+> [English README](./README.en.md) · [Website & Docs](https://feedmcp.com/mcp/?utm_source=mcp_stdio) · [Get API Key ($0.10 free trial)](https://feedmcp.com/console/keys/?utm_source=mcp_stdio) · [193 Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=mcp_stdio) · [中文文档](https://feedmcp.com/zh/mcp/?utm_source=mcp_stdio)
 
 ---
 

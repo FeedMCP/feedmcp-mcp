@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "feedmcp-mcp"
-version = "0.1.2"
-description = "FeedMCP 4-tool OAuth 2.1 & stdio MCP bridge for Claude, Cursor, Windsurf, Cline, Cherry Studio, and uvx — live public social media & ad library data across 21 global and Chinese platforms (193 endpoints)."
+version = "0.1.3"
+description = "FeedMCP 4-tool OAuth & stdio MCP bridge (uvx) for Claude, Cursor & Cline — live social & ad library data across 21 platforms (193 endpoints)."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10,<4.0"
