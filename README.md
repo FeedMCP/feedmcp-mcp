@@ -55,12 +55,13 @@
 
 ### Gemini CLI
 
-本仓库内置 `gemini-extension.json`，可直接通过命令行运行：
+本仓库就是一个 Gemini CLI 扩展，一条命令安装：
 
 ```bash
-export FEEDMCP_API_KEY="fmk_live_your_api_key"
 gemini extensions install https://github.com/FeedMCP/feedmcp-mcp
 ```
+
+安装时会提示填写 API Key，存进系统钥匙串；留空也能装，只能查接口和价格。以后要改 Key，运行 `gemini extensions config feedmcp`。也可以不填，改用环境变量 `FEEDMCP_API_KEY`。
 
 ### 如果客户端原生支持远程 Streamable HTTP MCP
 
