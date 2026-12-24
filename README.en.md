@@ -1,6 +1,6 @@
 # @feedmcp/mcp — FeedMCP Stdio MCP Server
 
-Stdio-to-Streamable-HTTP MCP bridge for **FeedMCP** (`https://api.feedmcp.com/mcp`). Connect Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf, Gemini CLI, and any local stdio MCP client to **193 read-only public data endpoints across 21 global and Chinese social platforms** — zero local scraping, zero cookies, pay per call from `$0.0003` (failed calls are free).
+Stdio-to-Streamable-HTTP MCP bridge for **FeedMCP** (`https://api.feedmcp.com/mcp`). Connect Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf, Gemini CLI, and any local stdio MCP client to **194 read-only public data endpoints across 21 global and Chinese social platforms** — zero local scraping, zero cookies, pay per call from `$0.003` (failed calls are free).
 
 > [中文文档](./README.md) · [Website](https://feedmcp.com/?utm_source=mcp_stdio) · [Get an API Key ($0.10 free trial)](https://feedmcp.com/console/keys/?utm_source=mcp_stdio) · [Endpoint Pricing](https://feedmcp.com/pricing/?utm_source=mcp_stdio)
 
@@ -31,7 +31,7 @@ Stdio-to-Streamable-HTTP MCP bridge for **FeedMCP** (`https://api.feedmcp.com/mc
 
 - `find` — free, no key: discover endpoints and prices by natural language query.
 - `describe` — free, no key: inspect parameters and response schema for an endpoint.
-- `call` — pay per call from `$0.0003` (failed calls free): fetch one page of normalized JSON with optional `max_price` and `idempotency_key`.
+- `call` — pay per call from `$0.003` (failed calls free): fetch one page of normalized JSON with optional `max_price` and `idempotency_key`.
 - `account` — free (key required): check balance and usage.
 
 ## Test

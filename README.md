@@ -1,8 +1,8 @@
 # @feedmcp/mcp — FeedMCP 本地 stdio MCP Server
 
-**把小红书、抖音、微信公众号/视频号、微博、B站、知乎、快手以及 TikTok、YouTube、X、Instagram、Reddit 等 21 个平台 193 个公开数据接口，通过标准 stdio MCP 接入 Claude Desktop、Cursor、Cherry Studio、Cline、Windsurf、Gemini CLI 等任意客户端。**
+**把小红书、抖音、微信公众号/视频号、微博、B站、知乎、快手以及 TikTok、YouTube、X、Instagram、Reddit 等 21 个平台 194 个公开数据接口，通过标准 stdio MCP 接入 Claude Desktop、Cursor、Cherry Studio、Cline、Windsurf、Gemini CLI 等任意客户端。**
 
-> [English README](./README.en.md) · [Website & Docs](https://feedmcp.com/mcp/?utm_source=mcp_stdio) · [Get API Key ($0.10 free trial)](https://feedmcp.com/console/keys/?utm_source=mcp_stdio) · [193 Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=mcp_stdio) · [中文文档](https://feedmcp.com/zh/mcp/?utm_source=mcp_stdio)
+> [English README](./README.en.md) · [Website & Docs](https://feedmcp.com/mcp/?utm_source=mcp_stdio) · [Get API Key ($0.10 free trial)](https://feedmcp.com/console/keys/?utm_source=mcp_stdio) · [194 Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=mcp_stdio) · [中文文档](https://feedmcp.com/zh/mcp/?utm_source=mcp_stdio)
 
 ---
 
@@ -10,7 +10,7 @@
 
 - **零依赖轻量桥接**：纯 Node.js（>= 18）实现 stdio ↔ Streamable HTTP (`https://api.feedmcp.com/mcp`) 透传，启动极快，无需本地浏览器、Cookie 或账号登录。
 - **免 Key 免费探索**：`find`（按自然语言搜接口）和 `describe`（查参数与单价）无需 API Key 即可免费调用。
-- **按次付费、失败不扣费**：调用 `call` 低至 **$0.0003/次**，支持 `max_price` 预算上限与 `idempotency_key` 防重扣；接口出错不计费。
+- **按次付费、失败不扣费**：调用 `call` 低至 **$0.003/次**，支持 `max_price` 预算上限与 `idempotency_key` 防重扣；接口出错不计费。
 - **21 平台统一 JSON**：覆盖小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、B站、知乎、快手、TikTok、YouTube、Instagram、X、Reddit、LinkedIn、Meta/Google 广告库等。
 
 ---
