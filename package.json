@@ -1,6 +1,6 @@
 {
   "name": "@feedmcp/mcp",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "FeedMCP 4-tool OAuth & stdio MCP bridge for Claude, Cursor & Windsurf — live social & ad library data across 21 platforms (194 endpoints).",
   "type": "module",
   "bin": {
