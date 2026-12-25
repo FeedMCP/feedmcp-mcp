@@ -1,7 +1,7 @@
 {
   "name": "@feedmcp/mcp",
-  "version": "0.1.5",
-  "description": "FeedMCP 4-tool OAuth & stdio MCP bridge for Claude, Cursor & Windsurf — live social & ad library data across 21 platforms (194 endpoints).",
+  "version": "0.1.6",
+  "description": "查小红书、抖音、微信公众号、视频号、微博、B站、知乎、快手数据的 MCP 服务，可接 Claude、Cursor、Cherry Studio、WorkBuddy 等客户端：关键词搜索、作品详情、互动数据、评论、达人和热榜；也支持 TikTok、YouTube、Instagram、X、Reddit 等，共 21 个平台、194 个接口；一把 Key，按次付费，每次 $0.003 起，失败不收费。 FeedMCP MCP server — social media & ad library data.",
   "type": "module",
   "bin": {
     "feedmcp-mcp": "src/bin.js"
@@ -48,7 +48,18 @@
     "cursor",
     "chatgpt",
     "social-media-api",
-    "ai-agents"
+    "ai-agents",
+    "小红书",
+    "抖音",
+    "微信公众号",
+    "视频号",
+    "微博",
+    "B站",
+    "知乎",
+    "快手",
+    "小红书API",
+    "抖音API",
+    "公众号API"
   ],
   "author": "FeedMCP",
   "license": "MIT",
